@@ -55,4 +55,4 @@ Cite manuscript v1 for the mathematics and the commit used for the Lean
 development. [Citation metadata](CITATION.cff) records the draft byline.
 The Lean proofs were developed with Kimi K3.1 Pro and Codex. GPT Astra and
 Gemini Carbon independently reviewed the Lean statements against the
-manuscript. The code license awaits confirmation.
+manuscript. The Lean repository is licensed under [Apache-2.0](LICENSE).

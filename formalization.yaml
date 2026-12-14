@@ -19,7 +19,7 @@ project:
     distinct specified terminals to one component outside the terminal set.
   authors: [Igor Kortchemski]
   responsible_maintainers: [Igor Kortchemski]
-  # Add the confirmed SPDX code license and matching root LICENSE before intake.
+  license: Apache-2.0
 classification:
   arxiv: [math.PR]
   msc2020: ['60C05', '05C05', '05C80']
