@@ -5,12 +5,15 @@ prepared for Hexagon. The draft credits Astra, Claude, and Carbon, directed by
 Igor Kortchemski. The [statement index](README.md#main-results) links each
 result to its Lean proof.
 
-Astra and Gemini Carbon independently reviewed the statements against
-internal draft V4. The Hexagon v1 source has the same text and numbering
+Astra and Gemini Carbon independently reviewed and provisionally approved
+the statements against internal draft V4 before the main proof campaign.
+The Hexagon v1 source has the same text and numbering
 for all 44 numbered statements and labelled displays. Gemini Carbon then
 reviewed all five elaborated Lean statements directly against Hexagon v1
 at commit `f3e595a460e7ec125fb90a04b7877bf189abc26e` and found no
-substantive mismatches.
+substantive mismatches. On 14 December 2026, after proof completion and
+Carbon’s v1 recheck, Igor Kortchemski ratified all five statements
+(Theorems 1.1, 1.2, 1.3, 1.5, and 3.1).
 
 The Lean statement of Theorem 1.2 includes the exact bracket
 $1.0187805362 < 1+ε < 1.0187805363$ from the manuscript's proof. The Lean
