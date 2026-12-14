@@ -63,7 +63,13 @@ review:
     rational bracket from the proof of
     Theorem 1.2 and states positivity of the conditioning events explicitly
     in Theorem 1.5. The Lean proof audit found only propext, Quot.sound and
-    Classical.choice. A clean checkout built the library, Challenge and
-    Solution with the pinned public dependencies. Lake Comparator accepted
-    their exports with all bundled kernels. GitHub CI and official Palomar
-    preflight are pending.
+    Classical.choice. In December 2026, a clean checkout of proof commit
+    ade259b9b8c08382026734e9bd457b3db9315145 built the library, Challenge
+    and Solution with the pinned public dependencies. Lake Comparator
+    accepted their exports with all bundled kernels. GitHub CI and the
+    submitter’s full Palomar mechanical preflight passed in December 2026
+    at 51af509b03b76c66c669dd1b39312a3dc8f1e03d. Lean’s kernel, con-ron
+    and NanoDa accepted all five results in the preflight. The later
+    candidate records this evidence in documentation and metadata.
+    Registry verification runs separately. The formalization report
+    links to the GitHub CI and mechanical preflight runs.

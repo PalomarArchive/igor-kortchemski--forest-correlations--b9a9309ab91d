@@ -47,7 +47,11 @@ run `lake comparator` with the toolchain's `bin` directory on `PATH` to check
 the theorem types, axiom closure, and proofs. The checked exports passed
 Comparator with all bundled kernels. The
 [GitHub workflow](.github/workflows/lean.yml) defines the build and comparison
-checks. GitHub CI and Palomar preflight are pending.
+checks. In December 2026, [GitHub CI](https://github.com/igor-kortchemski/forest-correlations/actions/runs/49274048822)
+and the [full Palomar mechanical preflight](https://github.com/igor-kortchemski/forest-correlations/actions/runs/49277039093)
+passed on commit `51af509b03b76c66c669dd1b39312a3dc8f1e03d`. The
+[formalization report](FORMALIZATION_REPORT.md#verification) records the
+checked commits and results.
 
 ## Provenance and citation
 

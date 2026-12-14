@@ -76,4 +76,10 @@ cache of the exact pinned public dependencies. Its Challenge and Solution
 exports were byte-identical to the exports accepted by `lake comparator
 --paranoid` with Bubblewrap. Lean's default and paranoid kernels, Lean4Lean,
 NanoDa, con-leche, and con-ron all accepted the Solution. GitHub CI and the
-official Palomar preflight remain pending.
+submitter’s full Palomar mechanical preflight both passed in December 2026
+on commit `51af509b03b76c66c669dd1b39312a3dc8f1e03d`. The preflight had
+zero errors or warnings. Lean’s kernel, con-ron, and NanoDa accepted all
+five configured proofs. The changes from that commit to this report
+are documentation and submission metadata. Palomar’s registry verification
+is a separate run. [GitHub CI](https://github.com/igor-kortchemski/forest-correlations/actions/runs/49274048822) ·
+[Mechanical preflight](https://github.com/igor-kortchemski/forest-correlations/actions/runs/49277039093).
