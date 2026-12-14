@@ -1,4 +1,17 @@
 module
 
-public import ForestCorrelations.Model
-public import ForestCorrelations.Pilots
+public import ForestCorrelations.Edge.Degenerate
+public import ForestCorrelations.Edge.Disjoint
+public import ForestCorrelations.Forest.Orientation
+public import ForestCorrelations.Kernel.Choices.Removal
+public import ForestCorrelations.Kernel.Choices.Terminals
+public import ForestCorrelations.Kernel.Gradient
+public import ForestCorrelations.Matrix.PolyStability
+public import ForestCorrelations.Stability.Propagation
+public import ForestCorrelations.Terminal.ConditionalConsequences
+public import ForestCorrelations.Terminal.Consequences
+public import ForestCorrelations.Terminal.GlueAlgebra
+public import ForestCorrelations.Terminal.Isolated
+public import ForestCorrelations.Terminal.PositiveMass
+public import ForestCorrelations.Terminal.ResponseMatrix
+public import ForestCorrelations.Terminal.SpokeStep
