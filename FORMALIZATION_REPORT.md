@@ -1,8 +1,14 @@
 # Formalization report
 
-The comparison scope is Theorems 1.1, 1.2, 1.3, 1.5, and 3.1 of manuscript V4.
-The source is credited to ChatGPT and directed by Igor Kortchemski. The
-[statement index](README.md#main-results) links each result to its Lean proof.
+The comparison scope is Theorems 1.1, 1.2, 1.3, 1.5, and 3.1 of manuscript v1,
+prepared for Hexagon. The draft credits Astra, Claude, and Carbon, directed by
+Igor Kortchemski. The [statement index](README.md#main-results) links each
+result to its Lean proof.
+
+The independent statement reviews used internal draft V4. Comparison with
+the Hexagon v1 source found identical text and numbering in all 44 numbered
+statements and labelled displays. The differences in the TeX are the byline,
+the expanded AI-use account, and a page break.
 
 ## Source correspondence
 
@@ -52,7 +58,6 @@ Solution contain zero proof holes. The Challenge contains the five deliberate
 proof holes. The frozen statement types and their defining dependencies match
 their reviewed versions. The axiom audit reports only `propext`,
 `Quot.sound`, and `Classical.choice` for each public theorem.
-
 
 A clean checkout of proof commit `ade259b9b8c08382026734e9bd457b3db9315145`
 rebuilt the library and Solution with warnings treated as errors. Its Challenge

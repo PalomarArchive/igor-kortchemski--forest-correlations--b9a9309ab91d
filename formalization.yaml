@@ -25,13 +25,16 @@ classification:
   msc2020: ['60C05', '05C05', '05C80']
 sources:
   - title: Connectivity inequalities and approximate negative correlation in random spanning forests
-    authors: [ChatGPT]
+    authors: [Astra, Claude, Carbon]
     contributors:
       - name: Igor Kortchemski
         role: director
-    type: manuscript
+    type: paper
     relationship: formalizes
-    note: The source is manuscript V4.
+    note: >-
+      The listed credits are from the Hexagon submission draft, intended as
+      manuscript v1. It preserves the statement text and numbering of the
+      internal V4 draft used for independent review.
 status:
   scope: >-
     Comparator selects Theorems 1.1, 1.2, 1.3, 1.5, and 3.1. Proof
@@ -51,8 +54,9 @@ review:
   reviewers: [GPT Astra, Gemini Carbon]
   notes: >-
     Both reviewers compared the statements and defining assumptions with the
-    V4 manuscript. The Lean proof audit found only propext, Quot.sound and
-    Classical.choice. A clean checkout built the library, Challenge and
-    Solution with the pinned public dependencies. Lake Comparator accepted
-    their exports with all bundled kernels. GitHub CI and official Palomar
+    internal V4 manuscript. The Hexagon v1 statement text and numbering
+    match the reviewed draft. The Lean proof audit found only propext,
+    Quot.sound and Classical.choice. A clean checkout built the library,
+    Challenge and Solution with the pinned public dependencies. Lake
+    Comparator accepted their exports with all bundled kernels. GitHub CI and official Palomar
     preflight are pending.

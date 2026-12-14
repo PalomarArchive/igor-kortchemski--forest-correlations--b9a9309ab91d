@@ -1,7 +1,8 @@
 # Connectivity inequalities and approximate negative correlation in random spanning forests
 
-Lean 4 and Mathlib formalization of the five main results in manuscript V4 by
-ChatGPT, directed by Igor Kortchemski. In a finite loopless multigraph with
+Lean 4 and Mathlib formalization of the five main results in manuscript v1,
+prepared for Hexagon. The manuscript credits Astra, Claude, and Carbon,
+directed by Igor Kortchemski. In a finite loopless multigraph with
 distinct labels for parallel edges, a spanning forest has probability
 proportional to the product of its nonnegative edge weights.
 
@@ -43,14 +44,15 @@ lake build Challenge
 The repository pins Lean `v4.35.0` and Mathlib at
 `56a005855ea17e0b0958f73ec801ae140b0a1679`. On Linux with working Bubblewrap,
 run `lake comparator` with the toolchain's `bin` directory on `PATH` to check
-the theorem types, axiom closure, and proofs. The checked exports passed Comparator with all bundled kernels. The
+the theorem types, axiom closure, and proofs. The checked exports passed
+Comparator with all bundled kernels. The
 [GitHub workflow](.github/workflows/lean.yml) defines the build and comparison
 checks. GitHub CI and Palomar preflight are pending.
 
 ## Provenance and citation
 
-Cite manuscript V4 for the mathematics and the commit used for the Lean
-development. [Citation metadata](CITATION.cff) records the source byline.
+Cite manuscript v1 for the mathematics and the commit used for the Lean
+development. [Citation metadata](CITATION.cff) records the draft byline.
 The Lean proofs were developed with Kimi K3.1 Pro and Codex. GPT Astra and
 Gemini Carbon independently reviewed the Lean statements against the
 manuscript. The code license awaits confirmation.

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: Cite this Lean formalization by commit and cite manuscript V4 for the mathematical results.
+message: Cite this Lean formalization by commit and cite manuscript v1 for the mathematical results.
 title: Connectivity inequalities and approximate negative correlation in random spanning forests
 type: software
 authors:
@@ -9,6 +9,8 @@ references:
   - type: generic
     title: Connectivity inequalities and approximate negative correlation in random spanning forests
     authors:
-      - name: ChatGPT
-    version: V4
-    notes: Directed by Igor Kortchemski.
+      - name: Astra
+      - name: Claude
+      - name: Carbon
+    version: v1
+    notes: Hexagon submission draft, directed by Igor Kortchemski.
