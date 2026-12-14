@@ -17,22 +17,22 @@ universe u v
 
 /-- Theorem 1.1. -/
 theorem association : Association.{u, v} := by
-  sorry
+  exact association_of_excess (excess_of_terminalBounds terminalBoundsMain)
 
 /-- Theorem 1.2. -/
 theorem edgeBound : EdgeBound.{u, v} := by
-  sorry
+  exact edgeBound_of_excess (excess_of_terminalBounds terminalBoundsMain)
 
 /-- Theorem 1.3. -/
 theorem excess : Excess.{u, v} := by
-  sorry
+  exact excess_of_terminalBounds terminalBoundsMain
 
 /-- Theorem 1.5. -/
 theorem conditional : Conditional.{u, v} := by
-  sorry
+  exact conditional_of_terminalBounds terminalBoundsMain
 
 /-- Theorem 3.1. -/
 theorem terminalBounds : TerminalBounds.{u, v} := by
-  sorry
+  exact terminalBoundsMain
 
 end ForestCorrelations

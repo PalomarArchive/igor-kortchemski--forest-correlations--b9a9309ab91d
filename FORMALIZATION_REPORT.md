@@ -1,15 +1,54 @@
 # Formalization report
 
-The comparison interface identifies the five main theorem statements. Exact graph, weight, event and strictness hypotheses are recorded in [Challenge.lean](Challenge.lean). A Lean definition of a target is a specification. The corresponding Solution declaration is counted only when Lean checks a proof with the permitted axiom closure.
+The comparison scope is Theorems 1.1, 1.2, 1.3, 1.5, and 3.1 of manuscript V4.
+The source is credited to ChatGPT and directed by Igor Kortchemski. The
+[statement index](README.md#main-results) links each result to its Lean proof.
 
-## Development
+## Source correspondence
 
-- The finite labelled forest model and both independent determinant and interpolation identities compile exactly at the project's Lean and Mathlib pins.
-- Labelled insertion yields the forest criterion and the three-way description of connectivity. Every finite label set has a spanning forest with identical connectivity.
-- The mass lemmas give nonnegativity, a lower bound from the empty forest, monotonicity and a positive-weight witness criterion.
-- The three-terminal covariance and two-pair comparison follow algebraically from the corresponding sector excesses. The reductions are conditional on those excess estimates.
-- Theorem 1.3 is a formal consequence of the triple clause of Theorem 3.1.
+The model represents edges by labels with two unequal endpoints and defines
+undirected connectivity even when parallel labels have different orientations.
+Connectivity partitions are specified by their nonsingleton blocks, with every
+remaining terminal required to be a singleton. Witnesses use positive-weight
+interior components and one positive edge from each specified terminal into
+the same component. In the probability statements, the empty forest guarantees
+a positive partition function. It also guarantees positivity of both
+conditioning masses in Theorem 1.5.
+
+- **Theorems 1.1, 1.3, and 1.5.** The proof specializes Theorem 3.1 and expands
+  the event masses into disjoint terminal sectors. It checks the degenerate
+  vertex cases of Theorem 1.1 and both strictness equivalences of Theorem 1.5.
+  [Association](ForestCorrelations/Terminal/PositiveMass.lean),
+  [three-terminal excess](ForestCorrelations/Terminal/Consequences.lean),
+  [conditional covariance](ForestCorrelations/Terminal/ConditionalConsequences.lean).
+- **Theorem 1.2.** The proof splits into zero-weight, parallel, incident, and
+  disjoint cases. The disjoint case uses Theorem 1.3, the determinant Rayleigh
+  inequality, and the scalar optimization from Section 4. The constant is
+  $1+ε$, where $ε>0$ satisfies $7ε^3+13ε^2+53ε=1$. Lean checks uniqueness
+  and the rational decimal bounds appearing in the interface.
+  [Edge bound](ForestCorrelations/Main/EdgeBoundProof.lean),
+  [scalar optimization](ForestCorrelations/Edge/Scalar.lean).
+- **Theorem 3.1.** The proof follows the paper's spoke-restoration induction
+  for the two weak signs. A positive component gives a strictly signed
+  correction when a positively weighted spoke is restored. The converse
+  follows by gluing exact terminal sectors and summing the normalized excess
+  over the interior components.
+  [Induction](ForestCorrelations/Terminal/Induction.lean),
+  [correction signs](ForestCorrelations/Terminal/SpokeNormalize.lean),
+  [component additivity](ForestCorrelations/Terminal/GlueAdditivity.lean).
+
+The supporting development includes the determinant-operator formula,
+half-plane stability, Rayleigh inequality, positive-component kernel
+criterion, exact contraction and gluing formulas, and the edge-pair
+determinant calculation. The five numbered theorems delimit the comparison
+scope.
 
 ## Verification
 
-The Challenge anchors for all five selected names pass. A local comparison of the five target specifications found matching types and reachable constants in the draft Challenge and the main model. A submission requires proofs and a separate comparison against the completed Solution.
+The Challenge and Solution are distinct build targets.
+[Comparator configuration](comparator.json) selects exactly the five main
+theorems. All five have explicit Challenge anchors. The implementation and
+Solution contain zero proof holes. The Challenge contains the five deliberate
+proof holes. The frozen statement types and their defining dependencies match
+their reviewed versions. The axiom audit reports only `propext`,
+`Quot.sound`, and `Classical.choice` for each public theorem.

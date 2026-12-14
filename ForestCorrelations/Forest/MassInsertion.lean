@@ -23,6 +23,22 @@ theorem massOn_univ [Fintype E] (A : Finset E → Prop) : massOn G w Finset.univ
   classical
   simp only [massOn, mass, Finset.sum_filter]
 
+/-- Labels of weight zero can be dropped from the available set for any event. -/
+theorem massOn_eq_mass_of_zero_outside [Fintype E] (L : Finset E) (A : Finset E → Prop)
+    (hzero : ∀ e ∉ L, w e = 0) : massOn G w L A = mass G w A := by
+  classical
+  unfold massOn mass
+  simp only [Finset.sum_filter]
+  apply Finset.sum_subset
+  · intro F hF
+    exact Finset.mem_powerset.mpr (Finset.subset_univ F)
+  · intro F _ hF
+    have hex : ∃ e ∈ F, e ∉ L := by
+      by_contra! h
+      exact hF (Finset.mem_powerset.mpr h)
+    obtain ⟨e, he, heL⟩ := hex
+    simp [Finset.prod_eq_zero he (hzero e heL)]
+
 theorem massOn_insert (L : Finset E) (e : E) (he : e ∉ L) (A : Finset E → Prop) :
     massOn G w (insert e L) A = massOn G w L A + w e *
       massOn G w L (fun F => ¬ Conn G F (G.src e) (G.dst e) ∧ A (insert e F)) := by

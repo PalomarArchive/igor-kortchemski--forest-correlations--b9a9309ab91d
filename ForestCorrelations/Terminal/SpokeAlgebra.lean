@@ -13,7 +13,7 @@ roadmap.  The sign hypotheses are stated for the exact two-by-two
 determinant and its diagonal corrections, independently of the graph model.
 -/
 
-public section
+@[expose] public section
 
 namespace ForestCorrelations
 

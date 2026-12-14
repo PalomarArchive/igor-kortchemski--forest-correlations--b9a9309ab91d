@@ -9,11 +9,11 @@ public section
 namespace ForestCorrelations
 
 /-- The triple excess normalized by the square of the discrete mass. -/
-noncomputable def normalizedTriple (d x y z t : ℝ) : ℝ :=
+@[expose] noncomputable def normalizedTriple (d x y z t : ℝ) : ℝ :=
   (d * t - (x * y + x * z + y * z)) / d^2
 
 /-- The two-pair excess normalized by the square of the discrete mass. -/
-noncomputable def normalizedTwoPairs (d x y t : ℝ) : ℝ := (x * y - d * t) / d^2
+@[expose] noncomputable def normalizedTwoPairs (d x y t : ℝ) : ℝ := (x * y - d * t) / d^2
 
 /-- Gluing across terminals adds the normalized triple excess when the
 sector masses combine by their exact compatibility rules. -/

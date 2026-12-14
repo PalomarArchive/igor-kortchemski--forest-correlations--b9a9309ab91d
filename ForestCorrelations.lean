@@ -3,11 +3,13 @@ module
 public import ForestCorrelations.Edge.Degenerate
 public import ForestCorrelations.Edge.Disjoint
 public import ForestCorrelations.Forest.Orientation
+public import ForestCorrelations.Kernel.Choices.DeletedVertex
 public import ForestCorrelations.Kernel.Choices.Removal
 public import ForestCorrelations.Kernel.Choices.Terminals
 public import ForestCorrelations.Kernel.Gradient
 public import ForestCorrelations.Matrix.PolyStability
 public import ForestCorrelations.Stability.Propagation
+public import ForestCorrelations.Statements
 public import ForestCorrelations.Terminal.ConditionalConsequences
 public import ForestCorrelations.Terminal.Consequences
 public import ForestCorrelations.Terminal.GlueAlgebra

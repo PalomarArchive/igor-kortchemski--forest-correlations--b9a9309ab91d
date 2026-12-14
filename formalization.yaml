@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Connectivity inequalities and approximate negative correlation in random spanning forests
+  description: >-
+    Lean 4 formalization of five main results on finite loopless multigraphs
+    with nonnegative weights on individually labelled edges. Forests have
+    probability proportional to the product of their edge weights. Theorem
+    1.1 gives positive association for connections sharing a vertex and its
+    strictness criterion. For distinct edge labels, Theorem 1.2 bounds the
+    joint inclusion probability by 1 + ε times the product of the marginals,
+    where ε is the unique positive root of 7ε³ + 13ε² + 53ε = 1. Theorem 1.3
+    proves the nonnegative three-terminal excess and its strictness criterion.
+    For four distinct vertices, Theorem 1.5 proves two conditional covariance
+    inequalities of opposite sign, including positivity of the conditioning
+    masses and exact strictness criteria. Theorem 3.1 proves the triple and
+    two-pair inequalities for arbitrary finite terminal sets. Strictness of
+    each partition inequality is equivalent to positive adjacency of its
+    distinct specified terminals to one component outside the terminal set.
+  authors: [Igor Kortchemski]
+  responsible_maintainers: [Igor Kortchemski]
+  # Add the confirmed SPDX code license and matching root LICENSE before intake.
+classification:
+  arxiv: [math.PR]
+  msc2020: ['60C05', '05C05', '05C80']
+sources:
+  - title: Connectivity inequalities and approximate negative correlation in random spanning forests
+    authors: [ChatGPT]
+    contributors:
+      - name: Igor Kortchemski
+        role: director
+    type: manuscript
+    relationship: formalizes
+    note: The source is manuscript V4.
+status:
+  scope: >-
+    Comparator selects Theorems 1.1, 1.2, 1.3, 1.5, and 3.1. Proof
+    modules include the supporting stability, kernel, gluing and edge-bound
+    arguments. The five deliberate holes in Challenge.lean are excluded.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: [Kimi K3.1 Pro, GPT-6, GPT Astra, Gemini Carbon]
+      framework: Codex coordination, model-assisted Lean proofs and independent statement checks
+      tool_setup: Lean 4.35.0 with the Mathlib revision in lake-manifest.json
+review:
+  status: independently agent-reviewed statements and kernel-checked proofs
+  reviewers: [GPT Astra, Gemini Carbon]
+  notes: >-
+    Both reviewers compared the statements and defining assumptions with the
+    V4 manuscript. The Lean proof audit found only propext, Quot.sound and
+    Classical.choice. GitHub CI and official Palomar preflight are pending.

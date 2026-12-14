@@ -42,7 +42,7 @@ private lemma imaginary_dotProduct_mulVec {n : Type*} [Fintype n]
   simp_rw [(map_sum Complex.imLm)]
   simp_rw [imaginary_entry]
   simp only [Finset.sum_add_distrib, Finset.sum_sub_distrib]
-  ring
+  ring_nf
 
 /-- A complex matrix with symmetric real part and positive definite imaginary part has
 nonzero determinant. In particular, it cannot have a nonzero vector in its kernel. -/

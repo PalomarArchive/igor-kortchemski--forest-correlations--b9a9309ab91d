@@ -148,6 +148,33 @@ theorem mixedDiag_eq_mixedDifference_diagonal (p : Matrix V V ℂ → ℂ) (A : 
   rw [hP (z i + 1) (z j + 1), hP (z i + 1) (z j), hP (z i) (z j + 1), hP (z i) (z j)]
   ring
 
+omit [Fintype V] [DecidableEq V] in
+/-- In a separately affine function, the mixed diagonal difference is the
+iterated partial derivative appearing in the edge operator of Lemma 2.1. -/
+theorem mixedDifference_eq_iterated_deriv {f : (V → ℂ) → ℂ}
+    (hf : Stability.Operators.SeparatelyAffine f) {i j : V} (hij : i ≠ j) (z : V → ℂ) :
+    Stability.Operators.mixedDifference f i j z =
+      deriv (fun s : ℂ => deriv (Stability.Operators.pairEval f z i j s) (z j)) (z i) := by
+  let P := Stability.Operators.pairEval f z i j
+  let a := P 0 0
+  let b := P 1 0 - P 0 0
+  let c := P 0 1 - P 0 0
+  let d := P 1 1 - P 1 0 - P 0 1 + P 0 0
+  have hP (s t : ℂ) : P s t = a + b * s + c * t + d * s * t :=
+    Stability.Operators.separatelyAffine_pairEval hf hij z s t
+  have hs (s : ℂ) : deriv (P s) (z j) = c + d * s := by
+    have heq : P s = fun t => (a + b * s) + (c + d * s) * t := by
+      funext t
+      rw [hP]
+      ring
+    rw [heq]
+    exact ((hasDerivAt_const_mul (x := z j) (c + d * s)).const_add (a + b * s)).deriv
+  change (P 1 1 - P 1 0) - (P 0 1 - P 0 0) = deriv (fun s => deriv (P s) (z j)) (z i)
+  simp_rw [hs]
+  rw [((hasDerivAt_const_mul (x := z i) d).const_add c).deriv]
+  dsimp only [d]
+  ring
+
 private theorem map_smul_edgeLaplacian (a : ℝ) (i j : V) :
     Complex.ofRealHom.mapMatrix (a • (edgeLaplacian i j : Matrix V V ℝ)) =
       (a : ℂ) • edgeLaplacian i j := by

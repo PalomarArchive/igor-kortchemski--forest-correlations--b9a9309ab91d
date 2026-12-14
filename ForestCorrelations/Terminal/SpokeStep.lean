@@ -2,7 +2,6 @@ module
 
 public import ForestCorrelations.Forest.Contract
 public import ForestCorrelations.Terminal.SpokeAlgebra
-import all ForestCorrelations.Terminal.SpokeAlgebra
 import Mathlib.Tactic.Positivity
 
 /-!
@@ -25,7 +24,7 @@ universe u v
 
 /-- A partition mass on the contracted graph, with its terminal and block
 sets transported by the contraction map. -/
-noncomputable def spokeContractW {V : Type u} {E : Type v} (G : Network V E)
+@[expose] noncomputable def spokeContractW {V : Type u} {E : Type v} (G : Network V E)
     (g : E) [Fintype (ContractLabel G g)] (w : E → ℝ) (T A B : Finset V) : ℝ :=
   W (contract G g) (fun e => w e.val) (T.image (contractVertex G g))
     (A.image (contractVertex G g)) (B.image (contractVertex G g))
