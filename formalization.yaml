@@ -5,18 +5,34 @@ project:
   description: >-
     Lean 4 formalization of five main results on finite loopless multigraphs
     with nonnegative weights on individually labelled edges. Forests have
-    probability proportional to the product of their edge weights. Theorem
-    1.1 gives positive association for connections sharing a vertex and its
-    strictness criterion. For distinct edge labels, Theorem 1.2 bounds the
-    joint inclusion probability by 1 + ε times the product of the marginals,
-    where ε is the unique positive root of 7ε³ + 13ε² + 53ε = 1. Theorem 1.3
-    proves the nonnegative three-terminal excess and its strictness criterion.
-    For four distinct vertices, Theorem 1.5 proves two conditional covariance
-    inequalities of opposite sign, including positivity of the conditioning
-    masses and exact strictness criteria. Theorem 3.1 proves the triple and
-    two-pair inequalities for arbitrary finite terminal sets. Strictness of
-    each partition inequality is equivalent to positive adjacency of its
-    distinct specified terminals to one component outside the terminal set.
+    probability proportional to the product of their edge weights; τ(x,y)
+    is the probability that x and y are connected. For a terminal set T,
+    W_π is the weighted mass of forests whose connectivity partition on T is
+    exactly π, all terminals outside the named blocks being singletons. A
+    positive component outside S is a connected component, possibly a single
+    vertex, of the graph on the vertices outside S with only its
+    positive-weight edges. Theorem 1.1: for all vertices a, b, c,
+    τ(a,b)τ(a,c) ≤ P(a↔b and a↔c) and τ(b,a)τ(a,c) ≤ τ(b,c); for distinct
+    a, b, c the first inequality is strict iff b and c lie in one positive
+    component outside {a} joined to a by a positive edge. Theorem 1.2: for
+    distinct edge labels, the joint inclusion probability is at most 1 + ε
+    times the product of the marginals, where ε is the unique positive root
+    of 7ε³ + 13ε² + 53ε = 1. Theorem 1.3: for distinct a, b, c and
+    T = {a, b, c}, W_{a|b|c}·W_{abc} ≥ W_{ab|c}W_{ac|b} + W_{ab|c}W_{bc|a} +
+    W_{ac|b}W_{bc|a}, strictly iff some positive component outside {a, b, c}
+    is joined to each of a, b, c by a positive edge. Theorem 1.5: for
+    distinct a, b, c, d, both conditioning events have positive mass; given
+    that d is connected to none of a, b, c, the events a↔b and a↔c have
+    nonnegative covariance, strictly iff b and c lie in one positive
+    component outside {a, d} joined to a by a positive edge; given that
+    neither a nor b is connected to c or d, the events a↔b and c↔d have
+    nonpositive covariance, strictly iff some positive component outside
+    {a, b, c, d} is joined to each of a, b, c, d by a positive edge. Theorem
+    3.1: for any finite terminal set T, for distinct a, b, c in T,
+    W_∅·W_{abc} ≥ W_{ab}W_{ac} + W_{ab}W_{bc} + W_{ac}W_{bc}, and for
+    distinct a, b, c, d in T, W_{ab}·W_{cd} ≥ W_∅·W_{ab,cd}; each is strict
+    iff some positive component outside T has a positive edge to each of the
+    three, respectively four, named terminals.
   authors: [Igor Kortchemski]
   responsible_maintainers: [Igor Kortchemski]
   license: Apache-2.0

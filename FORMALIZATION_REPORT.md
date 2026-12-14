@@ -20,6 +20,48 @@ $1.0187805362 < 1+ε < 1.0187805363$ from the manuscript's proof. The Lean
 statement of Theorem 1.5 explicitly asserts that both conditioning events
 have positive mass.
 
+## Statements in prose
+
+Here τ(x,y) is the probability that x and y are connected. For a terminal set
+T, W_π is the mass (sum of edge-weight products) of the forests whose
+connectivity partition on T is exactly π. The named blocks are blocks and
+every remaining terminal is a singleton (Lean `W`). A positive component
+outside S is a connected component, possibly a single vertex, of the graph on
+the vertices outside S with only its positive-weight edges (Lean `Witness`).
+
+- **Theorem 1.1.** For all vertices a, b, c, τ(a,b)·τ(a,c) ≤ P(a↔b and a↔c),
+  and τ(b,a)·τ(a,c) ≤ τ(b,c). For distinct a, b, c, the first inequality is
+  strict iff b and c lie in one positive component outside {a} that is joined
+  to a by a positive edge.
+- **Theorem 1.3.** For distinct a, b, c and T = {a, b, c}, the all-singletons
+  mass times the triple-block mass bounds from above the sum of the three
+  pairwise products of single-pair masses:
+  W_{a|b|c}·W_{abc} ≥ W_{ab|c}W_{ac|b} + W_{ab|c}W_{bc|a} + W_{ac|b}W_{bc|a}.
+  The inequality is strict iff some positive component outside {a, b, c} is
+  joined to each of a, b, c by a positive edge.
+- **Theorem 1.5.** Let a, b, c, d be distinct. Both conditioning events below
+  have positive mass.
+  1. Given that d is connected to none of a, b, c, the events a↔b and a↔c have
+     nonnegative covariance. It is strict iff b and c lie in one positive
+     component outside {a, d} that is joined to a by a positive edge.
+  2. Given that no cross-pair connection occurs (neither a nor b is connected
+     to c or d), the events a↔b and c↔d have nonpositive covariance. It is
+     strict iff some positive component outside {a, b, c, d} is joined to each
+     of a, b, c, d by a positive edge.
+- **Theorem 3.1.** Let T be any finite terminal set; in each mass, the
+  terminals of T outside the named blocks are singletons.
+  1. Triple inequality, for distinct a, b, c in T: the all-singletons mass
+     times the triple-block mass bounds from above the sum of the three
+     pairwise products of single-pair masses,
+     W_∅·W_{abc} ≥ W_{ab}W_{ac} + W_{ab}W_{bc} + W_{ac}W_{bc}.
+  2. Two-pair inequality, for distinct a, b, c, d in T: the product of the two
+     single-pair masses bounds from above the all-singletons mass times the
+     simultaneous two-pair mass, W_{ab}·W_{cd} ≥ W_∅·W_{ab,cd}.
+
+  Each inequality is strict iff some positive component outside T is joined by
+  a positive edge to every named terminal (a, b, c for the triple; a, b, c, d
+  for the two-pair).
+
 ## Source correspondence
 
 The model represents edges by labels with two unequal endpoints and defines
