@@ -31,8 +31,8 @@ are the two main implementation entry points.
 
 ## Verify
 
-With [Lean and Elan](https://leanprover-community.github.io/install/project.html)
-installed, run these commands from the repository root:
+After installing [Lean and Elan](https://leanprover-community.github.io/install/project.html),
+run the build commands from the repository root.
 
 ```sh
 lake exe cache get
@@ -43,9 +43,9 @@ lake build Challenge
 The repository pins Lean `v4.35.0` and Mathlib at
 `56a005855ea17e0b0958f73ec801ae140b0a1679`. On Linux with working Bubblewrap,
 run `lake comparator` with the toolchain's `bin` directory on `PATH` to check
-the theorem types, axiom closure, and proofs. The
-[GitHub workflow](.github/workflows/lean.yml) defines these checks. GitHub CI and
-Palomar preflight are pending.
+the theorem types, axiom closure, and proofs. The checked exports passed Comparator with all bundled kernels. The
+[GitHub workflow](.github/workflows/lean.yml) defines the build and comparison
+checks. GitHub CI and Palomar preflight are pending.
 
 ## Provenance and citation
 

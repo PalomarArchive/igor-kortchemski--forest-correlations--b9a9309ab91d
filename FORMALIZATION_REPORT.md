@@ -52,3 +52,13 @@ Solution contain zero proof holes. The Challenge contains the five deliberate
 proof holes. The frozen statement types and their defining dependencies match
 their reviewed versions. The axiom audit reports only `propext`,
 `Quot.sound`, and `Classical.choice` for each public theorem.
+
+
+A clean checkout of proof commit `ade259b9b8c08382026734e9bd457b3db9315145`
+rebuilt the library and Solution with warnings treated as errors. Its Challenge
+build reported exactly the five deliberate holes. The checkout reused the
+cache of the exact pinned public dependencies. Its Challenge and Solution
+exports were byte-identical to the exports accepted by `lake comparator
+--paranoid` with Bubblewrap. Lean's default and paranoid kernels, Lean4Lean,
+NanoDa, con-leche, and con-ron all accepted the Solution. GitHub CI and the
+official Palomar preflight remain pending.

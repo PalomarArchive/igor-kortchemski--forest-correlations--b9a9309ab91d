@@ -52,4 +52,7 @@ review:
   notes: >-
     Both reviewers compared the statements and defining assumptions with the
     V4 manuscript. The Lean proof audit found only propext, Quot.sound and
-    Classical.choice. GitHub CI and official Palomar preflight are pending.
+    Classical.choice. A clean checkout built the library, Challenge and
+    Solution with the pinned public dependencies. Lake Comparator accepted
+    their exports with all bundled kernels. GitHub CI and official Palomar
+    preflight are pending.
