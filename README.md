@@ -1,8 +1,8 @@
 # Connectivity inequalities and approximate negative correlation in random spanning forests
 
-Lean 4 and Mathlib formalization of the five main results in manuscript v1,
-prepared for Hexagon. The manuscript credits Astra, Claude, and Carbon,
-directed by Igor Kortchemski. In a finite loopless multigraph with
+Lean 4 and Mathlib formalization of the five main results of the Hexagon
+preprint [hexagon:2612.02026v1](https://hexagonmath.org/2612.02026v1). The paper's byline is Astra,
+Claude and Carbon, directed by Igor Kortchemski. In a finite loopless multigraph with
 distinct labels for parallel edges, a spanning forest has probability
 proportional to the product of its nonnegative edge weights.
 
@@ -63,8 +63,9 @@ checked commits and results.
 
 ## Provenance and citation
 
-Cite manuscript v1 for the mathematics and the commit used for the Lean
-development. [Citation metadata](CITATION.cff) records the draft byline.
+Cite the Hexagon preprint [hexagon:2612.02026v1](https://hexagonmath.org/2612.02026v1) for the
+mathematics and the commit used for the Lean development.
+[Citation metadata](CITATION.cff) records the paper's byline.
 The Lean proofs were developed with Kimi K3.1 Pro and Codex. GPT Astra and
 Gemini Carbon independently reviewed the Lean statements against the
 manuscript. The Lean repository is licensed under [Apache-2.0](LICENSE).

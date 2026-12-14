@@ -1,8 +1,9 @@
 # Formalization report
 
-The comparison scope is Theorems 1.1, 1.2, 1.3, 1.5, and 3.1 of manuscript v1,
-prepared for Hexagon. The draft credits Astra, Claude, and Carbon, directed by
-Igor Kortchemski. The [statement index](README.md#main-results) links each
+The comparison scope is Theorems 1.1, 1.2, 1.3, 1.5, and 3.1 of the Hexagon
+preprint [hexagon:2612.02026v1](https://hexagonmath.org/2612.02026v1), whose byline is Astra, Claude and
+Carbon, directed by Igor Kortchemski. Its published source is the reviewed v1
+draft, up to one line break. The [statement index](README.md#main-results) links each
 result to its Lean proof.
 
 Astra and Gemini Carbon independently reviewed and provisionally approved

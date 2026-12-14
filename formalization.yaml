@@ -37,7 +37,7 @@ project:
   responsible_maintainers: [Igor Kortchemski]
   license: Apache-2.0
 classification:
-  arxiv: [math.PR]
+  arxiv: [math.PR, math.CO]
   msc2020: ['60C05', '05C05', '05C80']
 sources:
   - title: Connectivity inequalities and approximate negative correlation in random spanning forests
@@ -45,11 +45,16 @@ sources:
     contributors:
       - name: Igor Kortchemski
         role: director
-    type: paper
+    id: https://hexagonmath.org/2612.02026v1
+    type: preprint
+    location: Theorems 1.1, 1.2, 1.3, 1.5 and 3.1
     relationship: formalizes
+    license: CC-BY-4.0
     note: >-
-      The listed credits are from the Hexagon submission draft, intended as
-      manuscript v1. It preserves the statement text and numbering of the
+      Hexagon preprint hexagon:2612.02026v1 (14 December 2026). The authors
+      are the paper's byline; Hexagon's record credits Igor Kortchemski as
+      contributor. The published source is the reviewed v1 draft up to one
+      line break, and preserves the statement text and numbering of the
       internal V4 draft used for independent review.
 status:
   scope: >-

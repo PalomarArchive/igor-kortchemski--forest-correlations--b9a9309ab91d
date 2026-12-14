@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: Cite this Lean formalization by commit and cite manuscript v1 for the mathematical results.
+message: Cite this Lean formalization by commit and cite the Hexagon preprint hexagon:2612.02026v1 for the mathematical results.
 title: Connectivity inequalities and approximate negative correlation in random spanning forests
 type: software
 license: Apache-2.0
@@ -14,4 +14,8 @@ references:
       - name: Claude
       - name: Carbon
     version: v1
-    notes: Hexagon submission draft, directed by Igor Kortchemski.
+    url: https://hexagonmath.org/2612.02026v1
+    identifiers:
+      - type: url
+        value: https://hexagonmath.org/2612.02026v1
+    notes: Hexagon preprint hexagon:2612.02026v1, directed by Igor Kortchemski.
