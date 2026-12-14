@@ -53,10 +53,14 @@ review:
   status: independently agent-reviewed statements and kernel-checked proofs
   reviewers: [GPT Astra, Gemini Carbon]
   notes: >-
-    Both reviewers compared the statements and defining assumptions with the
-    internal V4 manuscript. The Hexagon v1 statement text and numbering
-    match the reviewed draft. The Lean proof audit found only propext,
-    Quot.sound and Classical.choice. A clean checkout built the library,
-    Challenge and Solution with the pinned public dependencies. Lake
-    Comparator accepted their exports with all bundled kernels. GitHub CI and official Palomar
+    Astra and Gemini Carbon compared the statements and defining assumptions
+    with internal draft V4. Gemini Carbon independently rechecked all five
+    elaborated statements against the Hexagon v1 draft at commit
+    f3e595a460e7ec125fb90a04b7877bf189abc26e and found no substantive
+    mismatches. Lean includes the exact rational bracket from the proof of
+    Theorem 1.2 and states positivity of the conditioning events explicitly
+    in Theorem 1.5. The Lean proof audit found only propext, Quot.sound and
+    Classical.choice. A clean checkout built the library, Challenge and
+    Solution with the pinned public dependencies. Lake Comparator accepted
+    their exports with all bundled kernels. GitHub CI and official Palomar
     preflight are pending.

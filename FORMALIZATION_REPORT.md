@@ -5,10 +5,17 @@ prepared for Hexagon. The draft credits Astra, Claude, and Carbon, directed by
 Igor Kortchemski. The [statement index](README.md#main-results) links each
 result to its Lean proof.
 
-The independent statement reviews used internal draft V4. Comparison with
-the Hexagon v1 source found identical text and numbering in all 44 numbered
-statements and labelled displays. The differences in the TeX are the byline,
-the expanded AI-use account, and a page break.
+Astra and Gemini Carbon independently reviewed the statements against
+internal draft V4. The Hexagon v1 source has the same text and numbering
+for all 44 numbered statements and labelled displays. Gemini Carbon then
+reviewed all five elaborated Lean statements directly against Hexagon v1
+at commit `f3e595a460e7ec125fb90a04b7877bf189abc26e` and found no
+substantive mismatches.
+
+The Lean statement of Theorem 1.2 includes the exact bracket
+$1.0187805362 < 1+ε < 1.0187805363$ from the manuscript's proof. The Lean
+statement of Theorem 1.5 explicitly asserts that both conditioning events
+have positive mass.
 
 ## Source correspondence
 
